@@ -1,10 +1,10 @@
-# Smod Mainframe: Decentralized Spatial Node Architecture
+# Smod Server: Decentralized Spatial Node Architecture
 
-**Smod Mainframe** is the Golang intelligence layer for a decentralized, spatial 3D simulation. It acts as the bridging protocol between the visual rendering engine (Source 2 / S&box) and external Web3, Agentic AI, and cryptoeconomic endpoints.
+**Smod** is the Golang intelligence layer for a decentralized, spatial 3D simulation. It acts as the bridging protocol between the visual rendering engine (Source 2 / S&box) and external Web3, Agentic AI, and cryptoeconomic endpoints.
 
 ## Architecture
 
-This project strictly decouples visual game-state rendering from mathematical asset accounting. 
+decouples visual game-state rendering from mathematical asset accounting. 
 - **Client (S&box C#)**: Dedicated solely to spatial XYZ coordinate telemetry, UI, and physics rendering.
 - **Mainframe (Golang)**: Evaluates telemetry through strict M&A due diligence protocols, Triple-Entry Accounting, Zero-Knowledge cryptography, and off-chain Google Agentic AI LLMs.
 
